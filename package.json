@@ -1,0 +1,27 @@
+{
+  "name": "sheets-notion-sync",
+  "version": "1.0.0",
+  "description": "Sincroniza dados entre Google Sheets e Notion automaticamente",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pietroarnhold/sheets-notion-sync.git"
+  },
+  "keywords": ["google-sheets", "notion", "sync", "automation"],
+  "author": "Pietro",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/pietro-arnhold/sheets-notion-sync/issues"
+  },
+  "homepage": "https://github.com/pietro-arnhold/sheets-notion-sync#readme",
+  "dependencies": {
+    "@notionhq/client": "^5.22.0",
+    "dotenv": "^17.4.2",
+    "googleapis": "^172.0.0"
+  }
+}
